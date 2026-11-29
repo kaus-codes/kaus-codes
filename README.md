@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What does the 'S' in the RSA encryption algorithm stand for?**
+**❓ In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?**
 
 Choose your answer:
 
-**A.** Secure
+**A.** <move></move>
 
-**B.** Shamir
+**B.** <slide></slide>
 
-**C.** Stable
+**C.** <marquee></marquee>
 
-**D.** Schottky
+**D.** <scroll></scroll>
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Shamir**
+### ✅ Correct Answer: **C**
+**<marquee></marquee>**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
