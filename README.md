@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?**
+**❓ What does "LCD" stand for?**
 
 Choose your answer:
 
-**A.** <move></move>
+**A.** Liquid Crystal Display
 
-**B.** <slide></slide>
+**B.** Last Common Difference
 
-**C.** <marquee></marquee>
+**C.** Long Continuous Design
 
-**D.** <scroll></scroll>
+**D.** Language Control Design
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**<marquee></marquee>**
+### ✅ Correct Answer: **A**
+**Liquid Crystal Display**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
