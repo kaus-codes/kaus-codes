@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What does "LCD" stand for?**
+**❓ In programming, the ternary operator is mostly defined with what symbol(s)?**
 
 Choose your answer:
 
-**A.** Liquid Crystal Display
+**A.** if then
 
-**B.** Last Common Difference
+**B.** ??
 
-**C.** Long Continuous Design
+**C.** ?
 
-**D.** Language Control Design
+**D.** ?:
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**Liquid Crystal Display**
+### ✅ Correct Answer: **D**
+**?:**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
