@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ In programming, the ternary operator is mostly defined with what symbol(s)?**
+**❓ What does the "MP" stand for in MP3?**
 
 Choose your answer:
 
-**A.** if then
+**A.** Moving Picture
 
-**B.** ??
+**B.** Multi Pass
 
-**C.** ?
+**C.** Music Player
 
-**D.** ?:
+**D.** Micro Point
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**?:**
+### ✅ Correct Answer: **A**
+**Moving Picture**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
