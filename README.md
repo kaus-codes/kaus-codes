@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What does the "MP" stand for in MP3?**
+**❓ Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?**
 
 Choose your answer:
 
-**A.** Moving Picture
+**A.** Corrupted Blood
 
-**B.** Multi Pass
+**B.** Shellshock
 
-**C.** Music Player
+**C.** Shellscript
 
-**D.** Micro Point
+**D.** Heartbleed
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**Moving Picture**
+### ✅ Correct Answer: **D**
+**Heartbleed**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
