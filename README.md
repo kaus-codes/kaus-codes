@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?**
+**❓ What is the code name for the mobile operating system Android 7.0?**
 
 Choose your answer:
 
-**A.** Corrupted Blood
+**A.** Nougat
 
-**B.** Shellshock
+**B.** Jelly Bean
 
-**C.** Shellscript
+**C.** Marshmallow
 
-**D.** Heartbleed
+**D.** Ice Cream Sandwich
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**Heartbleed**
+### ✅ Correct Answer: **A**
+**Nougat**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
