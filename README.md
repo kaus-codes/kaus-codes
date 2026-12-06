@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What is the code name for the mobile operating system Android 7.0?**
+**❓ Which of these programming languages is a low-level language?**
 
 Choose your answer:
 
-**A.** Nougat
+**A.** Python
 
-**B.** Jelly Bean
+**B.** Pascal
 
-**C.** Marshmallow
+**C.** C#
 
-**D.** Ice Cream Sandwich
+**D.** Assembly
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**Nougat**
+### ✅ Correct Answer: **D**
+**Assembly**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
