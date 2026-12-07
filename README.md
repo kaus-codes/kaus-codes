@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Which of these programming languages is a low-level language?**
+**❓ Moore's law originally stated that the number of transistors on a microprocessor chip would double every...**
 
 Choose your answer:
 
-**A.** Python
+**A.** Eight Years
 
-**B.** Pascal
+**B.** Four Years
 
-**C.** C#
+**C.** Year
 
-**D.** Assembly
+**D.** Two Years
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**Assembly**
+### ✅ Correct Answer: **C**
+**Year**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
