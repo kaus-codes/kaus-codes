@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Moore's law originally stated that the number of transistors on a microprocessor chip would double every...**
+**❓ What was the first company to use the term "Golden Master"?**
 
 Choose your answer:
 
-**A.** Eight Years
+**A.** Microsoft
 
-**B.** Four Years
+**B.** Apple
 
-**C.** Year
+**C.** Google
 
-**D.** Two Years
+**D.** IBM
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Year**
+### ✅ Correct Answer: **B**
+**Apple**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
