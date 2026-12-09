@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What was the first company to use the term "Golden Master"?**
+**❓ What does SSD stand for?**
 
 Choose your answer:
 
-**A.** Microsoft
+**A.** Solid State Drive
 
-**B.** Apple
+**B.** Solid State Disk
 
-**C.** Google
+**C.** Solution Source Disk
 
-**D.** IBM
+**D.** Source Solution Drive
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Apple**
+### ✅ Correct Answer: **A**
+**Solid State Drive**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
