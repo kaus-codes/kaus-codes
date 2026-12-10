@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What does SSD stand for?**
+**❓ What was the name of the security vulnerability found in Bash in 2014?**
 
 Choose your answer:
 
-**A.** Solid State Drive
+**A.** Stagefright
 
-**B.** Solid State Disk
+**B.** Shellshock
 
-**C.** Solution Source Disk
+**C.** Heartbleed
 
-**D.** Source Solution Drive
+**D.** Bashbug
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**Solid State Drive**
+### ✅ Correct Answer: **B**
+**Shellshock**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
