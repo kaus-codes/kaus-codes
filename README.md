@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What was the name of the security vulnerability found in Bash in 2014?**
+**❓ .rs is the top-level domain for what country?**
 
 Choose your answer:
 
-**A.** Stagefright
+**A.** Rwanda
 
-**B.** Shellshock
+**B.** Russia
 
-**C.** Heartbleed
+**C.** Romania
 
-**D.** Bashbug
+**D.** Serbia
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Shellshock**
+### ✅ Correct Answer: **D**
+**Serbia**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
