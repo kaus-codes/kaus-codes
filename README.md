@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ .rs is the top-level domain for what country?**
+**❓ What was the first company to use the term "Golden Master"?**
 
 Choose your answer:
 
-**A.** Rwanda
+**A.** Apple
 
-**B.** Russia
+**B.** Microsoft
 
-**C.** Romania
+**C.** IBM
 
-**D.** Serbia
+**D.** Google
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**Serbia**
+### ✅ Correct Answer: **A**
+**Apple**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
