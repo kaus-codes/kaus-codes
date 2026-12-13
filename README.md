@@ -205,24 +205,4 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What was the first company to use the term "Golden Master"?**
-
-Choose your answer:
-
-**A.** Apple
-
-**B.** Microsoft
-
-**C.** IBM
-
-**D.** Google
-
-<details>
-<summary>🎯 Click to reveal the correct answer!</summary>
-
-### ✅ Correct Answer: **A**
-**Apple**
-
----
-*Challenge yourself daily with programming trivia!* 🚀
-</details>
+Could not fetch a programming trivia right now. Please try again later.
