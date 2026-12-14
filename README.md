@@ -205,4 +205,24 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-Could not fetch a programming trivia right now. Please try again later.
+**❓ What does the acronym CDN stand for in terms of networking?**
+
+Choose your answer:
+
+**A.** Compressed Data Network
+
+**B.** Computational Data Network
+
+**C.** Content Delivery Network
+
+**D.** Content Distribution Network
+
+<details>
+<summary>🎯 Click to reveal the correct answer!</summary>
+
+### ✅ Correct Answer: **C**
+**Content Delivery Network**
+
+---
+*Challenge yourself daily with programming trivia!* 🚀
+</details>
