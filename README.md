@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What does the acronym CDN stand for in terms of networking?**
+**❓ What did the name of the Tor Anonymity Network orignially stand for?**
 
 Choose your answer:
 
-**A.** Compressed Data Network
+**A.** The Onion Router
 
-**B.** Computational Data Network
+**B.** The Ominous Router
 
-**C.** Content Delivery Network
+**C.** The Only Router
 
-**D.** Content Distribution Network
+**D.** The Orange Router
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Content Delivery Network**
+### ✅ Correct Answer: **A**
+**The Onion Router**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
