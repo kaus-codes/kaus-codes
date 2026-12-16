@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What did the name of the Tor Anonymity Network orignially stand for?**
+**❓ Which coding language was the #1 programming language in terms of usage on GitHub in 2015?**
 
 Choose your answer:
 
-**A.** The Onion Router
+**A.** PHP
 
-**B.** The Ominous Router
+**B.** C#
 
-**C.** The Only Router
+**C.** Python
 
-**D.** The Orange Router
+**D.** JavaScript
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**The Onion Router**
+### ✅ Correct Answer: **D**
+**JavaScript**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
