@@ -205,24 +205,4 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Which coding language was the #1 programming language in terms of usage on GitHub in 2015?**
-
-Choose your answer:
-
-**A.** PHP
-
-**B.** C#
-
-**C.** Python
-
-**D.** JavaScript
-
-<details>
-<summary>🎯 Click to reveal the correct answer!</summary>
-
-### ✅ Correct Answer: **D**
-**JavaScript**
-
----
-*Challenge yourself daily with programming trivia!* 🚀
-</details>
+Could not fetch a programming trivia right now. Please try again later.
