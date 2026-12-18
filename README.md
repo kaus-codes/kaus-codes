@@ -205,4 +205,24 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-Could not fetch a programming trivia right now. Please try again later.
+**❓ Which of the following languages is used as a scripting language in the Unity 3D game engine?**
+
+Choose your answer:
+
+**A.** Java
+
+**B.** C++
+
+**C.** Objective-C
+
+**D.** C#
+
+<details>
+<summary>🎯 Click to reveal the correct answer!</summary>
+
+### ✅ Correct Answer: **D**
+**C#**
+
+---
+*Challenge yourself daily with programming trivia!* 🚀
+</details>
