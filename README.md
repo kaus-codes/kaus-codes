@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Which of the following languages is used as a scripting language in the Unity 3D game engine?**
+**❓ In "Hexadecimal", what color would be displayed from the color code? "#00FF00"?**
 
 Choose your answer:
 
-**A.** Java
+**A.** Yellow
 
-**B.** C++
+**B.** Green
 
-**C.** Objective-C
+**C.** Blue
 
-**D.** C#
+**D.** Red
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**C#**
+### ✅ Correct Answer: **B**
+**Green**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
