@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ In "Hexadecimal", what color would be displayed from the color code? "#00FF00"?**
+**❓ Generally, which component of a computer draws the most power?**
 
 Choose your answer:
 
-**A.** Yellow
+**A.** Hard Drive
 
-**B.** Green
+**B.** Video Card
 
-**C.** Blue
+**C.** Power Supply
 
-**D.** Red
+**D.** Processor
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **B**
-**Green**
+**Video Card**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
