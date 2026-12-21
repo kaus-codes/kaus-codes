@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Generally, which component of a computer draws the most power?**
+**❓ What does the 'S' in the RSA encryption algorithm stand for?**
 
 Choose your answer:
 
-**A.** Hard Drive
+**A.** Schottky
 
-**B.** Video Card
+**B.** Secure
 
-**C.** Power Supply
+**C.** Shamir
 
-**D.** Processor
+**D.** Stable
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Video Card**
+### ✅ Correct Answer: **C**
+**Shamir**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
