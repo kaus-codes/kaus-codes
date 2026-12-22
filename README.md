@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What does the 'S' in the RSA encryption algorithm stand for?**
+**❓ How long is an IPv6 address?**
 
 Choose your answer:
 
-**A.** Schottky
+**A.** 64 bits
 
-**B.** Secure
+**B.** 128 bits
 
-**C.** Shamir
+**C.** 32 bits
 
-**D.** Stable
+**D.** 128 bytes
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Shamir**
+### ✅ Correct Answer: **B**
+**128 bits**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
