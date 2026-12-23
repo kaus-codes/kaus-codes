@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ How long is an IPv6 address?**
+**❓ According to the International System of Units, how many bytes are in a kilobyte of RAM?**
 
 Choose your answer:
 
-**A.** 64 bits
+**A.** 1000
 
-**B.** 128 bits
+**B.** 512
 
-**C.** 32 bits
+**C.** 1024
 
-**D.** 128 bytes
+**D.** 500
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**128 bits**
+### ✅ Correct Answer: **A**
+**1000**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
