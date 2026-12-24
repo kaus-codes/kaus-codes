@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ According to the International System of Units, how many bytes are in a kilobyte of RAM?**
+**❓ Linus Torvalds created which of these?**
 
 Choose your answer:
 
-**A.** 1000
+**A.** Wikipedia
 
-**B.** 512
+**B.** Python
 
-**C.** 1024
+**C.** Linux
 
-**D.** 500
+**D.** Microsoft Windows
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**1000**
+### ✅ Correct Answer: **C**
+**Linux**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
