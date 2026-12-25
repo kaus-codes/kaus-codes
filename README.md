@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Linus Torvalds created which of these?**
+**❓ What programming language was GitHub written in?**
 
 Choose your answer:
 
-**A.** Wikipedia
+**A.** Python
 
-**B.** Python
+**B.** Lua
 
-**C.** Linux
+**C.** Ruby
 
-**D.** Microsoft Windows
+**D.** JavaScript
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **C**
-**Linux**
+**Ruby**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
