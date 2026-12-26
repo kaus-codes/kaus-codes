@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What programming language was GitHub written in?**
+**❓ Which of these Cherry MX mechanical keyboard switches is both tactile and clicky?**
 
 Choose your answer:
 
-**A.** Python
+**A.** Cherry MX Blue
 
-**B.** Lua
+**B.** Cherry MX Red
 
-**C.** Ruby
+**C.** Cherry MX Black
 
-**D.** JavaScript
+**D.** Cherry MX Brown
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**Ruby**
+### ✅ Correct Answer: **A**
+**Cherry MX Blue**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
