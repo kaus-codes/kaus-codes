@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Which of these Cherry MX mechanical keyboard switches is both tactile and clicky?**
+**❓ In the programming language "Python", which of these statements would display the string "Hello World" correctly?**
 
 Choose your answer:
 
-**A.** Cherry MX Blue
+**A.** console.log("Hello World")
 
-**B.** Cherry MX Red
+**B.** echo "Hello World"
 
-**C.** Cherry MX Black
+**C.** printf("Hello World")
 
-**D.** Cherry MX Brown
+**D.** print("Hello World")
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **A**
-**Cherry MX Blue**
+### ✅ Correct Answer: **D**
+**print("Hello World")**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
