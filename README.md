@@ -205,24 +205,4 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ In the programming language "Python", which of these statements would display the string "Hello World" correctly?**
-
-Choose your answer:
-
-**A.** console.log("Hello World")
-
-**B.** echo "Hello World"
-
-**C.** printf("Hello World")
-
-**D.** print("Hello World")
-
-<details>
-<summary>🎯 Click to reveal the correct answer!</summary>
-
-### ✅ Correct Answer: **D**
-**print("Hello World")**
-
----
-*Challenge yourself daily with programming trivia!* 🚀
-</details>
+Could not fetch a programming trivia right now. Please try again later.
