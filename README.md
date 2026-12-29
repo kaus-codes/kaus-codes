@@ -205,4 +205,24 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-Could not fetch a programming trivia right now. Please try again later.
+**❓ What did the name of the Tor Anonymity Network orignially stand for?**
+
+Choose your answer:
+
+**A.** The Only Router
+
+**B.** The Ominous Router
+
+**C.** The Onion Router
+
+**D.** The Orange Router
+
+<details>
+<summary>🎯 Click to reveal the correct answer!</summary>
+
+### ✅ Correct Answer: **C**
+**The Onion Router**
+
+---
+*Challenge yourself daily with programming trivia!* 🚀
+</details>
