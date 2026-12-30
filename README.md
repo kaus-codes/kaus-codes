@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What did the name of the Tor Anonymity Network orignially stand for?**
+**❓ What does the DOS in Microsoft's first operating system "MS-DOS" stand for?**
 
 Choose your answer:
 
-**A.** The Only Router
+**A.** Dumb Operating System
 
-**B.** The Ominous Router
+**B.** Disk Operating System
 
-**C.** The Onion Router
+**C.** Diskless Operating System
 
-**D.** The Orange Router
+**D.** Driver Oriented System
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **C**
-**The Onion Router**
+### ✅ Correct Answer: **B**
+**Disk Operating System**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
