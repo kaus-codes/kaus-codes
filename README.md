@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What does the DOS in Microsoft's first operating system "MS-DOS" stand for?**
+**❓ Generally, which component of a computer draws the most power?**
 
 Choose your answer:
 
-**A.** Dumb Operating System
+**A.** Processor
 
-**B.** Disk Operating System
+**B.** Power Supply
 
-**C.** Diskless Operating System
+**C.** Hard Drive
 
-**D.** Driver Oriented System
+**D.** Video Card
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **B**
-**Disk Operating System**
+### ✅ Correct Answer: **D**
+**Video Card**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
