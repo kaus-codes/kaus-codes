@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ Generally, which component of a computer draws the most power?**
+**❓ What is the code name for the mobile operating system Android 7.0?**
 
 Choose your answer:
 
-**A.** Processor
+**A.** Jelly Bean
 
-**B.** Power Supply
+**B.** Nougat
 
-**C.** Hard Drive
+**C.** Ice Cream Sandwich
 
-**D.** Video Card
+**D.** Marshmallow
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
-### ✅ Correct Answer: **D**
-**Video Card**
+### ✅ Correct Answer: **B**
+**Nougat**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
