@@ -205,23 +205,23 @@ Answer it before revealing the solution!
 
 ## ☕ Fuel the Coders
 
-**❓ What is the code name for the mobile operating system Android 7.0?**
+**❓ Which of these is not a layer in the OSI model for data communications?**
 
 Choose your answer:
 
-**A.** Jelly Bean
+**A.** Application Layer
 
-**B.** Nougat
+**B.** Connection Layer
 
-**C.** Ice Cream Sandwich
+**C.** Transport Layer
 
-**D.** Marshmallow
+**D.** Physical Layer
 
 <details>
 <summary>🎯 Click to reveal the correct answer!</summary>
 
 ### ✅ Correct Answer: **B**
-**Nougat**
+**Connection Layer**
 
 ---
 *Challenge yourself daily with programming trivia!* 🚀
